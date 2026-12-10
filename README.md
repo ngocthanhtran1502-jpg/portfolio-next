@@ -3,7 +3,7 @@
 Phiên bản nâng cấp đa trang của trang Portfolio cá nhân **Trần Thanh Ngọc** (`23130178` · `23VLTH` — Khoa Vật lý – Vật lý Kỹ thuật, Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM) được xây dựng trên **Next.js App Router**, **TypeScript**, **Tailwind CSS v4** và **shadcn/ui**.
 
 - **Mã nguồn GitHub:** https://github.com/ngocthanhtran1502-jpg/portfolio-next
-- **Bản triển khai Production (Vercel):** https://portfolio-next.vercel.app
+- **Bản triển khai Production (Vercel):** https://portfolio-next-six-eosin.vercel.app
 
 ---
 
